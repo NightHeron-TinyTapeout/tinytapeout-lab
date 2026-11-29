@@ -1,6 +1,6 @@
 # NightHeron TinyTapeout 学习导航
 
-状态：2026-11-29 本地规划与骨架；组织已创建；课程骨架正在发布。所有课程设计待实现，尚无已验证可流片项目。
+状态：2026-11-29 已发布课程规划与骨架；组织及 7 个独立仓库已创建。所有课程设计待实现，尚无已验证可流片项目。
 
 ## 学习路线
 
@@ -25,3 +25,10 @@ Wokwi 入门 → 按钮计数器 → PWM → LFSR → UART。每个课程独立�
 - [提交记录空表](tracking/submissions.csv)
 
 课程模板放组织，第一期学生作品建议先放各自账号，降低门户授权复杂度。需要统一保管时再在组织内建学生独立仓库。
+
+## 维护者入口
+
+- [组织首页](https://github.com/NightHeron-TinyTapeout)
+- [GF 公共基础模板](https://github.com/NightHeron-TinyTapeout/ttgf-lab-base)
+
+5 个工程仓库已开启 Template repository；可以用 Use this template 复制骨架，但不代表功能实现或流片验证已完成。
